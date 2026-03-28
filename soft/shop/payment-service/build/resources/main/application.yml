@@ -1,0 +1,9 @@
+server:
+  port: 8084
+
+spring:
+  application:
+    name: payment-service
+
+payment:
+  success-rate: 0.92

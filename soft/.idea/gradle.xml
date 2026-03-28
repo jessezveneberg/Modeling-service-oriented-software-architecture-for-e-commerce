@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="GradleSettings">
+    <option name="linkedExternalProjectsSettings">
+      <GradleProjectSettings>
+        <option name="externalProjectPath" value="$PROJECT_DIR$/shop/auth-service" />
+        <option name="modules">
+          <set>
+            <option value="$PROJECT_DIR$/shop/auth-service" />
+          </set>
+        </option>
+      </GradleProjectSettings>
+      <GradleProjectSettings>
+        <option name="externalProjectPath" value="$PROJECT_DIR$/shop/cart-order-service" />
+        <option name="modules">
+          <set>
+            <option value="$PROJECT_DIR$/shop/cart-order-service" />
+          </set>
+        </option>
+      </GradleProjectSettings>
+      <GradleProjectSettings>
+        <option name="externalProjectPath" value="$PROJECT_DIR$/shop/catalog-service" />
+        <option name="modules">
+          <set>
+            <option value="$PROJECT_DIR$/shop/catalog-service" />
+          </set>
+        </option>
+      </GradleProjectSettings>
+      <GradleProjectSettings>
+        <option name="externalProjectPath" value="$PROJECT_DIR$/shop/payment-service" />
+        <option name="modules">
+          <set>
+            <option value="$PROJECT_DIR$/shop/payment-service" />
+          </set>
+        </option>
+      </GradleProjectSettings>
+    </option>
+  </component>
+</project>
